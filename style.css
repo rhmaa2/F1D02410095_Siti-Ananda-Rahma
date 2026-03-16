@@ -1,0 +1,42 @@
+figure{
+text-align:center;
+}
+
+p{
+text-align: justify;
+}
+
+table{
+margin:auto;
+}
+
+.konsul{
+margin-top:15px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+}
+
+nav a {
+    color: rgb(0, 0, 0);
+}
+
+nav{
+display:flex;
+gap:30px;
+background-color: rgb(230, 129, 196);
+}
+
+footer{
+    background-color: rgb(230, 129, 196)
+}
+
+a:hover{
+color:red;
+}
+
+a:focus-visible{
+outline:2px solid rgb(25, 0, 255);
+}
