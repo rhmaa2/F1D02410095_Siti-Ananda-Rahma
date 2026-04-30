@@ -13,6 +13,7 @@
             <nav>
                 <a href="index.html">Home</a>
                 <a href="page2.html">Rekomendasi Skincare</a>
+                <a href="login.php">Login</a>
             </nav>
             <figure>
                 <img src="hello.jpg" alt="Heading Gambar" width="550" height="250">
@@ -100,7 +101,7 @@
                 <h2>Konsultasi Yuk! </h2>
                 <p>Kesehatan kulit setiap orang berbeda-beda, sehingga perawatan yang dibutuhkan juga tidak selalu sama. Melalui form konsultasi ini, kamu dapat mengirimkan informasi mengenai kondisi dan permasalahan kulit yang sedang dialami. Data yang kamu isi akan membantu memberikan gambaran mengenai tipe dan kondisi kulitmu, sehingga dapat menjadi dasar dalam menentukan perawatan serta penggunaan skincare yang lebih tepat, efektif, dan sesuai dengan kebutuhan kulitmu.</p>        
 
-                <form class="konsul"action="konsultasi.php" method="POST" enctype="multipart/form-data">
+                <form class="konsul"action="formKonsultasi.php" method="POST" enctype="multipart/form-data">
                     <fieldset>
                         <legend>Data Konsultasi</legend>
                         <label for="nama">Nama:</label>
@@ -148,10 +149,25 @@
                         <input type="file" id="foto" name="foto" accept="image/*">
                     </fieldset>
 
-                    <br><button type="reset">Batalkan</button>
-                    <button type="submit">Daftar</button>
+                    <button type="submit" onclick="return tanya()">Daftar</button>
+                    <p id="hasil"></p>
                 </form>
             </section>
+
+            <script>
+
+            function tanya() {
+                let inputan = confirm("Apakah Anda yakin ingin mengirim data?");
+
+                if(inputan) {
+                    document.getElementById("hasil").innerHTML = "Data Berhasil Terkirim";
+                    return true;
+                } else {
+                    document.getElementById("hasil").innerHTML = "Pengiriman dibatalkan";
+                    return false;
+                }
+            }
+            </script>
         </main>
 
         <footer>
